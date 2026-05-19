@@ -1,2 +1,2 @@
-# pengumuman-kelulusan
-pengumuman kelulusan smk negeri 1 pujut
+# pengumuman-kelulusan-SPMB
+pengumuman kelulusan SPMB untuk sekolah tingkat SMA/SMK
