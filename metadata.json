@@ -1,0 +1,6 @@
+{
+  "name": "Pengumuman Kelulusan SMKN 1 Pujut",
+  "description": "Aplikasi pengecekan status kelulusan seleksi penerimaan siswa baru (SPMB) SMKN 1 Pujut menggunakan NISN.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
